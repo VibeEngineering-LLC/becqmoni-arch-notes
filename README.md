@@ -1,5 +1,9 @@
 # Проект рефакторинга BecqMoni
 
+> **Unofficial project.** Not affiliated with, endorsed, sponsored or approved by the BecqMoni authors or LSRM LLC (ООО «ЛСРМ»). BecqMoni, SpectraLine and NuclideMaster are names of their owners and are used here only to identify the software discussed.
+>
+> **Неофициальный проект.** Не связан с авторами BecqMoni и ООО «ЛСРМ», не одобрен и не спонсирован ими. BecqMoni, SpectraLine и NuclideMaster — обозначения их владельцев; используются только для указания, о каких программах идёт речь.
+
 Рабочий репозиторий проекта пересмотра архитектуры [BecqMoni](https://github.com/Am6er/BecqMoni).
 
 **Сайт:** https://vibeengineering-llc.github.io/becqmoni-arch-notes/
