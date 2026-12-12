@@ -4,11 +4,13 @@ This repository uses different licenses for different parts.
 2. Original documentation and diagrams (README, the analysis pages, figures/) — Creative Commons Attribution 4.0
    International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
 3. Material derived from third-party programs stays under the license of the respective program: code quotations,
-   identifiers, menu structures, configuration data (including wizard/data/) taken from BecqMoni
+   identifiers, menu structures and configuration data taken from BecqMoni
    (https://github.com/Am6er/BecqMoni), which is licensed under the GNU General Public License, version 2
    (https://www.gnu.org/licenses/old-licenses/gpl-2.0.html); its copyright holders are the BecqMoni authors.
    Nothing in this repository changes that license.
-4. spectraline.* and nuclidemaster.* are summaries of documentation published by LSRM LLC (https://lsrm.ru).
+4. Nuclear and X-ray data in wizard/data/ come from third-party sources (IAEA Live Chart of Nuclides, ENSDF)
+   and remain subject to the terms of those sources; they are not covered by the licenses above.
+5. spectraline.* and nuclidemaster.* are summaries of documentation published by LSRM LLC (https://lsrm.ru).
    Rights to the original documentation belong to LSRM LLC; no license to it is granted here.
 
 -------------------------------------------------------------------------------
